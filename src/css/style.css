@@ -163,16 +163,16 @@ header .carousel-control-next {
     padding: 0 0 5px 0;
 }
 
-.nav-bar {
+.navbar-desktop .nav-bar {
     width: 100%;
 }
 
-nav {
+.navbar-desktop nav {
     width: 100%;
     background-color: #04600C;
 }
 
-.main-menu {
+.navbar-desktop .main-menu {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -180,7 +180,7 @@ nav {
     padding: 0;
 }
 
-.main-menu li {
+.navbar-desktop .main-menu li {
     padding: 20px;
 }
 
@@ -197,11 +197,11 @@ nav {
     color: #04600C;
 }
 
-.dropdown {
+.navbar-desktop .dropdown {
     position: relative;
 }
 
-.sub-menu {
+.navbar-desktop .dropdown .sub-menu {
     display: none;
     position: absolute;
     top: 100%;
@@ -211,28 +211,28 @@ nav {
     background-color: #fff;
 }
 
-.main-menu li:hover>.sub-menu {
+.navbar-desktop .main-menu li:hover>.sub-menu {
     display: block;
 }
 
-.sub-menu li:hover {
+.navbar-desktop .dropdown .sub-menu li:hover {
     background-color: #EED620;
 }
 
-.navbar-desktop .sub-menu>li>a {
+.navbar-desktop .dropdown .sub-menu>li>a {
     display: block;
     color: #000;
 }
 
-.navbar-desktop .sub-menu>li:hover>a {
+.navbar-desktop .dropdown .sub-menu>li:hover>a {
     color: #04600C;
 }
 
-.main-menu li.active {
+.navbar-desktop .main-menu li.active {
     background-color: #EED620;
 }
 
-.main-menu li.active>a {
+.navbar-desktop .main-menu li.active>a {
     color: #04600C;
 }
 
@@ -813,10 +813,10 @@ footer .right-bottom button {
         font-size: 23px;
     }
 
-    .navbar-mobile .main-menu > li:hover > a {
-    background-color: transparent;
-    color: #fff;
-}
+    .navbar-mobile .main-menu>li:hover>a {
+        background-color: transparent;
+        color: #fff;
+    }
 
     .toggleBtn {
         position: absolute;
